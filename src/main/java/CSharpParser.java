@@ -202,10 +202,10 @@ public class CSharpParser extends CSharpParserBase {
 
 	private static String[] makeLiteralNames() {
 		return new String[] {
-			null, "'\\u00EF\\u00BB\\u00BF'", null, "'/***/'", null, null, null, null, 
-			"'#'", "'abstract'", "'add'", "'alias'", "'__arglist'", "'as'", "'ascending'", 
-			"'async'", "'await'", "'base'", "'bool'", "'break'", "'by'", "'byte'", 
-			"'case'", "'catch'", "'char'", "'checked'", "'class'", "'const'", "'continue'", 
+			null, null, null, "'/***/'", null, null, null, null, "'#'", "'abstract'", 
+			"'add'", "'alias'", "'__arglist'", "'as'", "'ascending'", "'async'", 
+			"'await'", "'base'", "'bool'", "'break'", "'by'", "'byte'", "'case'", 
+			"'catch'", "'char'", "'checked'", "'class'", "'const'", "'continue'", 
 			"'decimal'", "'default'", "'delegate'", "'descending'", "'do'", "'double'", 
 			"'dynamic'", "'else'", "'enum'", "'equals'", "'event'", "'explicit'", 
 			"'extern'", "'false'", "'finally'", "'fixed'", "'float'", "'for'", "'foreach'", 

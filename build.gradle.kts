@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.4.20"
+    kotlin("jvm") version "2.5.0"
     id("com.gradleup.shadow") version "9.6.1"
 
     antlr
@@ -21,10 +21,10 @@ dependencies {
     implementation("io.reactivex.rxjava3:rxkotlin:3.0.1")
 
     // Use Logger
-    implementation("ch.qos.logback:logback-classic:1.6.3")
+    implementation("ch.qos.logback:logback-classic:1.6.10")
 
     // Use JDT
-    implementation("org.eclipse.jdt:org.eclipse.jdt.core:3.47.0")
+    implementation("org.eclipse.jdt:org.eclipse.jdt.core:3.48.0")
 
     // Use the Kotlin test library.
     testImplementation("org.jetbrains.kotlin:kotlin-test")

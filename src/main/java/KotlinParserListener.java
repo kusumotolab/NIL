@@ -277,6 +277,36 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitFunctionDeclaration(KotlinParser.FunctionDeclarationContext ctx);
 	/**
+	 * Enter a parse tree produced by {@link KotlinParser#anonymousFunction}.
+	 * @param ctx the parse tree
+	 */
+	void enterAnonymousFunction(KotlinParser.AnonymousFunctionContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#anonymousFunction}.
+	 * @param ctx the parse tree
+	 */
+	void exitAnonymousFunction(KotlinParser.AnonymousFunctionContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#anonymousFunctionParameters}.
+	 * @param ctx the parse tree
+	 */
+	void enterAnonymousFunctionParameters(KotlinParser.AnonymousFunctionParametersContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#anonymousFunctionParameters}.
+	 * @param ctx the parse tree
+	 */
+	void exitAnonymousFunctionParameters(KotlinParser.AnonymousFunctionParametersContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#anonymousFunctionParameter}.
+	 * @param ctx the parse tree
+	 */
+	void enterAnonymousFunctionParameter(KotlinParser.AnonymousFunctionParameterContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#anonymousFunctionParameter}.
+	 * @param ctx the parse tree
+	 */
+	void exitAnonymousFunctionParameter(KotlinParser.AnonymousFunctionParameterContext ctx);
+	/**
 	 * Enter a parse tree produced by {@link KotlinParser#functionValueParameters}.
 	 * @param ctx the parse tree
 	 */
@@ -347,6 +377,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitCompanionObject(KotlinParser.CompanionObjectContext ctx);
 	/**
+	 * Enter a parse tree produced by {@link KotlinParser#companionBlock}.
+	 * @param ctx the parse tree
+	 */
+	void enterCompanionBlock(KotlinParser.CompanionBlockContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#companionBlock}.
+	 * @param ctx the parse tree
+	 */
+	void exitCompanionBlock(KotlinParser.CompanionBlockContext ctx);
+	/**
 	 * Enter a parse tree produced by {@link KotlinParser#propertyDeclaration}.
 	 * @param ctx the parse tree
 	 */
@@ -356,6 +396,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 * @param ctx the parse tree
 	 */
 	void exitPropertyDeclaration(KotlinParser.PropertyDeclarationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#fullMultiPropertyDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void enterFullMultiPropertyDeclaration(KotlinParser.FullMultiPropertyDeclarationContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#fullMultiPropertyDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void exitFullMultiPropertyDeclaration(KotlinParser.FullMultiPropertyDeclarationContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#explicitBackingField}.
 	 * @param ctx the parse tree
@@ -376,6 +426,86 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 * @param ctx the parse tree
 	 */
 	void exitMultiVariableDeclaration(KotlinParser.MultiVariableDeclarationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#multiParenVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void enterMultiParenVariableDeclaration(KotlinParser.MultiParenVariableDeclarationContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#multiParenVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void exitMultiParenVariableDeclaration(KotlinParser.MultiParenVariableDeclarationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#multiPositionalVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void enterMultiPositionalVariableDeclaration(KotlinParser.MultiPositionalVariableDeclarationContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#multiPositionalVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void exitMultiPositionalVariableDeclaration(KotlinParser.MultiPositionalVariableDeclarationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#variableDeclarationWithRenaming}.
+	 * @param ctx the parse tree
+	 */
+	void enterVariableDeclarationWithRenaming(KotlinParser.VariableDeclarationWithRenamingContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#variableDeclarationWithRenaming}.
+	 * @param ctx the parse tree
+	 */
+	void exitVariableDeclarationWithRenaming(KotlinParser.VariableDeclarationWithRenamingContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#fullMultiVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void enterFullMultiVariableDeclaration(KotlinParser.FullMultiVariableDeclarationContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#fullMultiVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void exitFullMultiVariableDeclaration(KotlinParser.FullMultiVariableDeclarationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#fullMultiParenVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void enterFullMultiParenVariableDeclaration(KotlinParser.FullMultiParenVariableDeclarationContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#fullMultiParenVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void exitFullMultiParenVariableDeclaration(KotlinParser.FullMultiParenVariableDeclarationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#fullMultiPositionalVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void enterFullMultiPositionalVariableDeclaration(KotlinParser.FullMultiPositionalVariableDeclarationContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#fullMultiPositionalVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void exitFullMultiPositionalVariableDeclaration(KotlinParser.FullMultiPositionalVariableDeclarationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#fullVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void enterFullVariableDeclaration(KotlinParser.FullVariableDeclarationContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#fullVariableDeclaration}.
+	 * @param ctx the parse tree
+	 */
+	void exitFullVariableDeclaration(KotlinParser.FullVariableDeclarationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#fullVariableDeclarationWithRenaming}.
+	 * @param ctx the parse tree
+	 */
+	void enterFullVariableDeclarationWithRenaming(KotlinParser.FullVariableDeclarationWithRenamingContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#fullVariableDeclarationWithRenaming}.
+	 * @param ctx the parse tree
+	 */
+	void exitFullVariableDeclarationWithRenaming(KotlinParser.FullVariableDeclarationWithRenamingContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#variableDeclaration}.
 	 * @param ctx the parse tree
@@ -477,6 +607,26 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitNullableType(KotlinParser.NullableTypeContext ctx);
 	/**
+	 * Enter a parse tree produced by {@link KotlinParser#definitelyNonNullableType}.
+	 * @param ctx the parse tree
+	 */
+	void enterDefinitelyNonNullableType(KotlinParser.DefinitelyNonNullableTypeContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#definitelyNonNullableType}.
+	 * @param ctx the parse tree
+	 */
+	void exitDefinitelyNonNullableType(KotlinParser.DefinitelyNonNullableTypeContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#definitelyNonNullableTypeOperand}.
+	 * @param ctx the parse tree
+	 */
+	void enterDefinitelyNonNullableTypeOperand(KotlinParser.DefinitelyNonNullableTypeOperandContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#definitelyNonNullableTypeOperand}.
+	 * @param ctx the parse tree
+	 */
+	void exitDefinitelyNonNullableTypeOperand(KotlinParser.DefinitelyNonNullableTypeOperandContext ctx);
+	/**
 	 * Enter a parse tree produced by {@link KotlinParser#typeReference}.
 	 * @param ctx the parse tree
 	 */
@@ -497,6 +647,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitFunctionType(KotlinParser.FunctionTypeContext ctx);
 	/**
+	 * Enter a parse tree produced by {@link KotlinParser#contextFunctionTypeParameters}.
+	 * @param ctx the parse tree
+	 */
+	void enterContextFunctionTypeParameters(KotlinParser.ContextFunctionTypeParametersContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#contextFunctionTypeParameters}.
+	 * @param ctx the parse tree
+	 */
+	void exitContextFunctionTypeParameters(KotlinParser.ContextFunctionTypeParametersContext ctx);
+	/**
 	 * Enter a parse tree produced by {@link KotlinParser#functionTypeReceiver}.
 	 * @param ctx the parse tree
 	 */
@@ -516,6 +676,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 * @param ctx the parse tree
 	 */
 	void exitUserType(KotlinParser.UserTypeContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#parenthesizedUserType}.
+	 * @param ctx the parse tree
+	 */
+	void enterParenthesizedUserType(KotlinParser.ParenthesizedUserTypeContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#parenthesizedUserType}.
+	 * @param ctx the parse tree
+	 */
+	void exitParenthesizedUserType(KotlinParser.ParenthesizedUserTypeContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#simpleUserType}.
 	 * @param ctx the parse tree
@@ -617,35 +787,15 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitExpression(KotlinParser.ExpressionContext ctx);
 	/**
-	 * Enter a parse tree produced by {@link KotlinParser#disjunction}.
+	 * Enter a parse tree produced by {@link KotlinParser#assignment}.
 	 * @param ctx the parse tree
 	 */
-	void enterDisjunction(KotlinParser.DisjunctionContext ctx);
+	void enterAssignment(KotlinParser.AssignmentContext ctx);
 	/**
-	 * Exit a parse tree produced by {@link KotlinParser#disjunction}.
+	 * Exit a parse tree produced by {@link KotlinParser#assignment}.
 	 * @param ctx the parse tree
 	 */
-	void exitDisjunction(KotlinParser.DisjunctionContext ctx);
-	/**
-	 * Enter a parse tree produced by {@link KotlinParser#conjunction}.
-	 * @param ctx the parse tree
-	 */
-	void enterConjunction(KotlinParser.ConjunctionContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#conjunction}.
-	 * @param ctx the parse tree
-	 */
-	void exitConjunction(KotlinParser.ConjunctionContext ctx);
-	/**
-	 * Enter a parse tree produced by {@link KotlinParser#equalityComparison}.
-	 * @param ctx the parse tree
-	 */
-	void enterEqualityComparison(KotlinParser.EqualityComparisonContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#equalityComparison}.
-	 * @param ctx the parse tree
-	 */
-	void exitEqualityComparison(KotlinParser.EqualityComparisonContext ctx);
+	void exitAssignment(KotlinParser.AssignmentContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#comparison}.
 	 * @param ctx the parse tree
@@ -657,75 +807,15 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitComparison(KotlinParser.ComparisonContext ctx);
 	/**
-	 * Enter a parse tree produced by {@link KotlinParser#namedInfix}.
+	 * Enter a parse tree produced by {@link KotlinParser#infixExpression}.
 	 * @param ctx the parse tree
 	 */
-	void enterNamedInfix(KotlinParser.NamedInfixContext ctx);
+	void enterInfixExpression(KotlinParser.InfixExpressionContext ctx);
 	/**
-	 * Exit a parse tree produced by {@link KotlinParser#namedInfix}.
+	 * Exit a parse tree produced by {@link KotlinParser#infixExpression}.
 	 * @param ctx the parse tree
 	 */
-	void exitNamedInfix(KotlinParser.NamedInfixContext ctx);
-	/**
-	 * Enter a parse tree produced by {@link KotlinParser#elvisExpression}.
-	 * @param ctx the parse tree
-	 */
-	void enterElvisExpression(KotlinParser.ElvisExpressionContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#elvisExpression}.
-	 * @param ctx the parse tree
-	 */
-	void exitElvisExpression(KotlinParser.ElvisExpressionContext ctx);
-	/**
-	 * Enter a parse tree produced by {@link KotlinParser#infixFunctionCall}.
-	 * @param ctx the parse tree
-	 */
-	void enterInfixFunctionCall(KotlinParser.InfixFunctionCallContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#infixFunctionCall}.
-	 * @param ctx the parse tree
-	 */
-	void exitInfixFunctionCall(KotlinParser.InfixFunctionCallContext ctx);
-	/**
-	 * Enter a parse tree produced by {@link KotlinParser#rangeExpression}.
-	 * @param ctx the parse tree
-	 */
-	void enterRangeExpression(KotlinParser.RangeExpressionContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#rangeExpression}.
-	 * @param ctx the parse tree
-	 */
-	void exitRangeExpression(KotlinParser.RangeExpressionContext ctx);
-	/**
-	 * Enter a parse tree produced by {@link KotlinParser#additiveExpression}.
-	 * @param ctx the parse tree
-	 */
-	void enterAdditiveExpression(KotlinParser.AdditiveExpressionContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#additiveExpression}.
-	 * @param ctx the parse tree
-	 */
-	void exitAdditiveExpression(KotlinParser.AdditiveExpressionContext ctx);
-	/**
-	 * Enter a parse tree produced by {@link KotlinParser#multiplicativeExpression}.
-	 * @param ctx the parse tree
-	 */
-	void enterMultiplicativeExpression(KotlinParser.MultiplicativeExpressionContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#multiplicativeExpression}.
-	 * @param ctx the parse tree
-	 */
-	void exitMultiplicativeExpression(KotlinParser.MultiplicativeExpressionContext ctx);
-	/**
-	 * Enter a parse tree produced by {@link KotlinParser#typeRHS}.
-	 * @param ctx the parse tree
-	 */
-	void enterTypeRHS(KotlinParser.TypeRHSContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#typeRHS}.
-	 * @param ctx the parse tree
-	 */
-	void exitTypeRHS(KotlinParser.TypeRHSContext ctx);
+	void exitInfixExpression(KotlinParser.InfixExpressionContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#prefixUnaryExpression}.
 	 * @param ctx the parse tree
@@ -776,6 +866,26 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 * @param ctx the parse tree
 	 */
 	void exitCallSuffix(KotlinParser.CallSuffixContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#postfixCallChain}.
+	 * @param ctx the parse tree
+	 */
+	void enterPostfixCallChain(KotlinParser.PostfixCallChainContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#postfixCallChain}.
+	 * @param ctx the parse tree
+	 */
+	void exitPostfixCallChain(KotlinParser.PostfixCallChainContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#callSuffixWithoutLambda}.
+	 * @param ctx the parse tree
+	 */
+	void enterCallSuffixWithoutLambda(KotlinParser.CallSuffixWithoutLambdaContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#callSuffixWithoutLambda}.
+	 * @param ctx the parse tree
+	 */
+	void exitCallSuffixWithoutLambda(KotlinParser.CallSuffixWithoutLambdaContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#annotatedLambda}.
 	 * @param ctx the parse tree
@@ -997,16 +1107,6 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitSuperExpression(KotlinParser.SuperExpressionContext ctx);
 	/**
-	 * Enter a parse tree produced by {@link KotlinParser#conditionalExpression}.
-	 * @param ctx the parse tree
-	 */
-	void enterConditionalExpression(KotlinParser.ConditionalExpressionContext ctx);
-	/**
-	 * Exit a parse tree produced by {@link KotlinParser#conditionalExpression}.
-	 * @param ctx the parse tree
-	 */
-	void exitConditionalExpression(KotlinParser.ConditionalExpressionContext ctx);
-	/**
 	 * Enter a parse tree produced by {@link KotlinParser#ifExpression}.
 	 * @param ctx the parse tree
 	 */
@@ -1037,6 +1137,26 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitWhenExpression(KotlinParser.WhenExpressionContext ctx);
 	/**
+	 * Enter a parse tree produced by {@link KotlinParser#whenSubject}.
+	 * @param ctx the parse tree
+	 */
+	void enterWhenSubject(KotlinParser.WhenSubjectContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#whenSubject}.
+	 * @param ctx the parse tree
+	 */
+	void exitWhenSubject(KotlinParser.WhenSubjectContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#whenSubjectVariable}.
+	 * @param ctx the parse tree
+	 */
+	void enterWhenSubjectVariable(KotlinParser.WhenSubjectVariableContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#whenSubjectVariable}.
+	 * @param ctx the parse tree
+	 */
+	void exitWhenSubjectVariable(KotlinParser.WhenSubjectVariableContext ctx);
+	/**
 	 * Enter a parse tree produced by {@link KotlinParser#whenEntry}.
 	 * @param ctx the parse tree
 	 */
@@ -1046,6 +1166,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 * @param ctx the parse tree
 	 */
 	void exitWhenEntry(KotlinParser.WhenEntryContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#whenGuard}.
+	 * @param ctx the parse tree
+	 */
+	void enterWhenGuard(KotlinParser.WhenGuardContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#whenGuard}.
+	 * @param ctx the parse tree
+	 */
+	void exitWhenGuard(KotlinParser.WhenGuardContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#whenCondition}.
 	 * @param ctx the parse tree
@@ -1107,15 +1237,15 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitFinallyBlock(KotlinParser.FinallyBlockContext ctx);
 	/**
-	 * Enter a parse tree produced by {@link KotlinParser#loopExpression}.
+	 * Enter a parse tree produced by {@link KotlinParser#loopStatement}.
 	 * @param ctx the parse tree
 	 */
-	void enterLoopExpression(KotlinParser.LoopExpressionContext ctx);
+	void enterLoopStatement(KotlinParser.LoopStatementContext ctx);
 	/**
-	 * Exit a parse tree produced by {@link KotlinParser#loopExpression}.
+	 * Exit a parse tree produced by {@link KotlinParser#loopStatement}.
 	 * @param ctx the parse tree
 	 */
-	void exitLoopExpression(KotlinParser.LoopExpressionContext ctx);
+	void exitLoopStatement(KotlinParser.LoopStatementContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#forExpression}.
 	 * @param ctx the parse tree
@@ -1287,6 +1417,26 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitModifierList(KotlinParser.ModifierListContext ctx);
 	/**
+	 * Enter a parse tree produced by {@link KotlinParser#classDeclarationModifierList}.
+	 * @param ctx the parse tree
+	 */
+	void enterClassDeclarationModifierList(KotlinParser.ClassDeclarationModifierListContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#classDeclarationModifierList}.
+	 * @param ctx the parse tree
+	 */
+	void exitClassDeclarationModifierList(KotlinParser.ClassDeclarationModifierListContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#classDeclarationModifier}.
+	 * @param ctx the parse tree
+	 */
+	void enterClassDeclarationModifier(KotlinParser.ClassDeclarationModifierContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#classDeclarationModifier}.
+	 * @param ctx the parse tree
+	 */
+	void exitClassDeclarationModifier(KotlinParser.ClassDeclarationModifierContext ctx);
+	/**
 	 * Enter a parse tree produced by {@link KotlinParser#functionModifierList}.
 	 * @param ctx the parse tree
 	 */
@@ -1297,6 +1447,26 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitFunctionModifierList(KotlinParser.FunctionModifierListContext ctx);
 	/**
+	 * Enter a parse tree produced by {@link KotlinParser#propertyModifierList}.
+	 * @param ctx the parse tree
+	 */
+	void enterPropertyModifierList(KotlinParser.PropertyModifierListContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#propertyModifierList}.
+	 * @param ctx the parse tree
+	 */
+	void exitPropertyModifierList(KotlinParser.PropertyModifierListContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#companionModifier}.
+	 * @param ctx the parse tree
+	 */
+	void enterCompanionModifier(KotlinParser.CompanionModifierContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#companionModifier}.
+	 * @param ctx the parse tree
+	 */
+	void exitCompanionModifier(KotlinParser.CompanionModifierContext ctx);
+	/**
 	 * Enter a parse tree produced by {@link KotlinParser#contextParameters}.
 	 * @param ctx the parse tree
 	 */
@@ -1306,6 +1476,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 * @param ctx the parse tree
 	 */
 	void exitContextParameters(KotlinParser.ContextParametersContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#contextParameter}.
+	 * @param ctx the parse tree
+	 */
+	void enterContextParameter(KotlinParser.ContextParameterContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#contextParameter}.
+	 * @param ctx the parse tree
+	 */
+	void exitContextParameter(KotlinParser.ContextParameterContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#contextModifier}.
 	 * @param ctx the parse tree
@@ -1327,6 +1507,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 */
 	void exitModifier(KotlinParser.ModifierContext ctx);
 	/**
+	 * Enter a parse tree produced by {@link KotlinParser#platformModifier}.
+	 * @param ctx the parse tree
+	 */
+	void enterPlatformModifier(KotlinParser.PlatformModifierContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#platformModifier}.
+	 * @param ctx the parse tree
+	 */
+	void exitPlatformModifier(KotlinParser.PlatformModifierContext ctx);
+	/**
 	 * Enter a parse tree produced by {@link KotlinParser#classModifier}.
 	 * @param ctx the parse tree
 	 */
@@ -1336,6 +1526,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 * @param ctx the parse tree
 	 */
 	void exitClassModifier(KotlinParser.ClassModifierContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#nonValueClassModifier}.
+	 * @param ctx the parse tree
+	 */
+	void enterNonValueClassModifier(KotlinParser.NonValueClassModifierContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#nonValueClassModifier}.
+	 * @param ctx the parse tree
+	 */
+	void exitNonValueClassModifier(KotlinParser.NonValueClassModifierContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#memberModifier}.
 	 * @param ctx the parse tree
@@ -1446,6 +1646,16 @@ public interface KotlinParserListener extends ParseTreeListener {
 	 * @param ctx the parse tree
 	 */
 	void exitAnnotation(KotlinParser.AnnotationContext ctx);
+	/**
+	 * Enter a parse tree produced by {@link KotlinParser#annotationName}.
+	 * @param ctx the parse tree
+	 */
+	void enterAnnotationName(KotlinParser.AnnotationNameContext ctx);
+	/**
+	 * Exit a parse tree produced by {@link KotlinParser#annotationName}.
+	 * @param ctx the parse tree
+	 */
+	void exitAnnotationName(KotlinParser.AnnotationNameContext ctx);
 	/**
 	 * Enter a parse tree produced by {@link KotlinParser#annotationList}.
 	 * @param ctx the parse tree
