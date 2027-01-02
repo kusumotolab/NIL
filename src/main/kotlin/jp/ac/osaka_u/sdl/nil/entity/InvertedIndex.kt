@@ -17,7 +17,8 @@ class InvertedIndex private constructor() {
             val endIndex = min(startIndex + partitionSize, tokenSequences.size)
             for (index in startIndex until endIndex) {
                 val nGrams = tokenSequences[index].toNgrams(gramSize)
-                nGrams.forEach { invertedIndex.hashTable.getOrPut(it) { mutableListOf() }.add(index to nGrams.size) }
+                val nGramInfo = index to nGrams.size
+                nGrams.forEach { invertedIndex.hashTable.getOrPut(it) { mutableListOf() }.add(nGramInfo) }
             }
             return invertedIndex
         }

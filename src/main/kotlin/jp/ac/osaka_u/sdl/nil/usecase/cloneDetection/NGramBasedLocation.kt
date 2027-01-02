@@ -7,11 +7,15 @@ import jp.ac.osaka_u.sdl.nil.entity.NGramInfo
 import jp.ac.osaka_u.sdl.nil.entity.NGrams
 
 class NGramBasedLocation(private val invertedIndex: InvertedIndex) : Location {
-    override fun locate(nGrams: NGrams, index: Int): Flowable<Map.Entry<NGramInfo, Int>> =
-        nGrams.flatMap { invertedIndex[it] }
-            .groupingBy { it }
-            .eachCount()
-            .asSequence()
-            .toFlowable()
-            .filter { (nGramInfo, _) -> index > nGramInfo.id }
+    override fun locate(nGrams: NGrams, index: Int): Flowable<Map.Entry<NGramInfo, Int>> {
+        val candidateCounts = mutableMapOf<NGramInfo, Int>()
+        nGrams.forEach { nGram ->
+            invertedIndex[nGram].forEach { nGramInfo ->
+                if (index > nGramInfo.id) {
+                    candidateCounts[nGramInfo] = (candidateCounts[nGramInfo] ?: 0) + 1
+                }
+            }
+        }
+        return candidateCounts.entries.toFlowable()
+    }
 }
